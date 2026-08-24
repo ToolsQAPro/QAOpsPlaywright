@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3803","@Web Popup Validations","","2026-08-20","passed","2026-08-20","","MoreValidations.spec.js","",""
+"","2985","@Web Browser Context Playwright test","","2026-08-20","passed","2026-08-20","","UIBasicstest.spec.js","",""
+"","6856","@Web Client App login for ADIDAS ORIGINAL","","2026-08-20","passed","2026-08-20","","ClientAppPO.spec.js","",""
+"","4872","@Web UI Controls","","2026-08-20","passed","2026-08-20","","UIBasicstest.spec.js","",""
+"","6637","@Web Client App login for ZARA COAT 3","","2026-08-20","passed","2026-08-20","","ClientAppPO.spec.js","",""
